@@ -272,6 +272,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxbqctok6nbt",
+      "publisherId": "pub_chunichi",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxbqa63px27a",
+      "title": "12月6日「山田涼介点灯式」1",
+      "deadline": "2027-12-06",
+      "productType": "便利店打印",
+      "productCode": "CHO11759",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxbqctok6nbt.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796554823492
+    },
+    {
       "id": "ed_mwyp17445yc0",
       "publisherId": "pub_nikkan",
       "kind": "个人",
