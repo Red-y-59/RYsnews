@@ -272,6 +272,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxbqomuq93kl",
+      "publisherId": "pub_mwdk20zibepw",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxbqa63px27a",
+      "title": "2026年12月06日 Hey!Say!JUMP 山田涼介 輝きで負けない男に他3",
+      "deadline": "",
+      "productType": "便利店打印",
+      "productCode": "SPP26C06",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxbqomuq93kl.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796555374514
+    },
+    {
       "id": "ed_mxbqmq8cf6me",
       "publisherId": "pub_mwdk20zibepw",
       "kind": "个人",
