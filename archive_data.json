@@ -272,6 +272,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxbqkhbg15xt",
+      "publisherId": "pub_hochi",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxbqa63px27a",
+      "title": "Hey!Say!JUMP・山田涼介「Love Is a Giftティファニー ホリデー2026」",
+      "deadline": "2027-12-06",
+      "productType": "便利店打印",
+      "productCode": "HCP12483",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxbqkhbg15xt.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796555180716
+    },
+    {
       "id": "ed_mxbqhcgx927s",
       "publisherId": "pub_chunichi",
       "kind": "个人",
