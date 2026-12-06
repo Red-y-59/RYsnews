@@ -272,6 +272,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxbqt3ky1d6s",
+      "publisherId": "pub_daily",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxbqa63px27a",
+      "title": "山田涼介ティファニー点灯式①",
+      "deadline": "2027-01-05",
+      "productType": "便利店打印",
+      "productCode": "DSP26C06",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxbqt3ky1d6s.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796555582818
+    },
+    {
       "id": "ed_mxbqqnufvqi8",
       "publisherId": "pub_mwdk20zibepw",
       "kind": "个人",
