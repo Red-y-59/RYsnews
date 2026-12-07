@@ -272,6 +272,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxd2tx1i6p85",
+      "publisherId": "pub_mwdj9szgu35a",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxbqa63px27a",
+      "title": "2026年12月6日付Hey!Say!JUMP山田涼介ティファニー巨大ツリー点灯式③",
+      "deadline": "2026-12-14",
+      "productType": "便利店打印",
+      "productCode": "SAE26C07",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxd2tx1i6p85.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796636242566
+    },
+    {
       "id": "ed_mxd2t0ltzhms",
       "publisherId": "pub_mwdj9szgu35a",
       "kind": "个人",
