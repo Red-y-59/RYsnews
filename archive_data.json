@@ -278,6 +278,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxighlq2nakw",
+      "publisherId": "pub_mwdk20zibepw",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxig7pz4c2w5",
+      "title": "2026年12月11日 Hey!Say!JUMP 山田涼介 クリスマスの予定は…他5",
+      "deadline": "",
+      "productType": "便利店打印",
+      "productCode": "SPP26C11",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxighlq2nakw.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796961513530
+    },
+    {
       "id": "ed_mxigh04k2aq5",
       "publisherId": "pub_mwdk20zibepw",
       "kind": "个人",
