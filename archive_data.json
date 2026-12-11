@@ -268,9 +268,32 @@
       "kind": "个人",
       "categoryId": "sub_mwdd3prqxqys",
       "name": "TIFFANY 26点灯"
+    },
+    {
+      "id": "evt_mxig7pz4c2w5",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "name": "祖马龙 26/12"
     }
   ],
   "editions": [
+    {
+      "id": "ed_mxig7pz4o67d",
+      "publisherId": "pub_daily",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxig7pz4c2w5",
+      "title": "Hey!　Say!　JUMP山田涼介「ジョー　マローン」イベント出演①",
+      "deadline": "2027-01-11",
+      "productType": "便利店打印",
+      "productCode": "DSP26C11",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxig7pz4o67d.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796961052480
+    },
     {
       "id": "ed_mxd2tx1i6p85",
       "publisherId": "pub_mwdj9szgu35a",
