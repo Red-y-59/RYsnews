@@ -278,6 +278,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxigbkkjwxkp",
+      "publisherId": "pub_daily",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxig7pz4c2w5",
+      "title": "Hey!　Say!　JUMP山田涼介「ジョー　マローン」イベント出演④",
+      "deadline": "2027-01-11",
+      "productType": "便利店打印",
+      "productCode": "DSP26C11",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxigbkkjwxkp.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796961232099
+    },
+    {
       "id": "ed_mxiga1vcuyu8",
       "publisherId": "pub_daily",
       "kind": "个人",
