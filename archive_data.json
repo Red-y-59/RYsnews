@@ -278,6 +278,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxigosmdqcss",
+      "publisherId": "pub_hochi",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxig7pz4c2w5",
+      "title": "Hey!Say!JUMP 山田涼介「ライブはデート気分」③",
+      "deadline": "2027-12-11",
+      "productType": "便利店打印",
+      "productCode": "HCP12500",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxigosmdqcss.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1796961849061
+    },
+    {
       "id": "ed_mxignp1kgfk6",
       "publisherId": "pub_hochi",
       "kind": "个人",
