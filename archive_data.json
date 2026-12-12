@@ -278,6 +278,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mxjt99bz74hr",
+      "publisherId": "pub_mwdj9szgu35a",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3prqxqys",
+      "eventId": "evt_mxig7pz4c2w5",
+      "title": "2026年12月11日付Hey!Say!JUMP山田涼介「タータン　テールズ」イベント",
+      "deadline": "2026-12-19",
+      "productType": "便利店打印",
+      "productCode": "SAE26C12",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mxjt99bz74hr.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1797043425407
+    },
+    {
       "id": "ed_mxj1bguvflra",
       "publisherId": "pub_nikkan",
       "kind": "个人",
