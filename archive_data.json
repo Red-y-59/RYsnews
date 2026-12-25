@@ -873,23 +873,6 @@
       "createdAt": 1795420834611
     },
     {
-      "id": "ed_mwrfsy4s74km",
-      "publisherId": "pub_daily",
-      "kind": "个人",
-      "categoryId": "cat_mwdguh80r20q",
-      "eventId": "evt_mwrf8d9mqulx",
-      "title": "山田涼介ゲーミングPCプロデュース④",
-      "deadline": "2026-12-21",
-      "productType": "便利店打印",
-      "productCode": "DSP26B22",
-      "sourceUrl": "",
-      "notes": "300",
-      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mwrfsy4s74km.jpg",
-      "inPrintList": false,
-      "printed": false,
-      "createdAt": 1795327776460
-    },
-    {
       "id": "ed_mwrfs03vokkp",
       "publisherId": "pub_daily",
       "kind": "个人",
