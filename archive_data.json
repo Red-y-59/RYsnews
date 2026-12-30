@@ -290,6 +290,23 @@
   ],
   "editions": [
     {
+      "id": "ed_my9qmbw0gath",
+      "publisherId": "pub_daily",
+      "kind": "团体",
+      "categoryId": "",
+      "eventId": "evt_my9p8y6p89oa",
+      "title": "Hey!Say!JUMP東京ドームコンサート⑤",
+      "deadline": "2027-01-28",
+      "productType": "便利店打印",
+      "productCode": "DSP26C30",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_my9qmbw0gath.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798611116976
+    },
+    {
       "id": "ed_my9qlk6hwu2u",
       "publisherId": "pub_daily",
       "kind": "团体",
