@@ -280,9 +280,32 @@
       "kind": "团体",
       "categoryId": "",
       "name": "Juliet"
+    },
+    {
+      "id": "evt_my9pb6yj0xbi",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3tak4y5t",
+      "name": "Juliet"
     }
   ],
   "editions": [
+    {
+      "id": "ed_my9pb6yjerf6",
+      "publisherId": "pub_chunichi",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3tak4y5t",
+      "eventId": "evt_my9pb6yj0xbi",
+      "title": "12月30日　Hey！Say！JUMPの東京ドーム公演　単独　山田涼介",
+      "deadline": "",
+      "productType": "便利店打印",
+      "productCode": "CHO11786",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_my9pb6yjerf6.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798608917755
+    },
     {
       "id": "ed_my9pa22aa6qt",
       "publisherId": "pub_chunichi",
