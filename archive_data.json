@@ -274,9 +274,32 @@
       "kind": "个人",
       "categoryId": "sub_mwdd3prqxqys",
       "name": "祖玛珑 26/12"
+    },
+    {
+      "id": "evt_my9p8y6p89oa",
+      "kind": "团体",
+      "categoryId": "",
+      "name": "Juliet"
     }
   ],
   "editions": [
+    {
+      "id": "ed_my9p8y6phsf5",
+      "publisherId": "pub_chunichi",
+      "kind": "团体",
+      "categoryId": "",
+      "eventId": "evt_my9p8y6p89oa",
+      "title": "12月30日　Hey！Say！JUMPの東京ドーム公演　グループ①",
+      "deadline": "2027-12-30",
+      "productType": "便利店打印",
+      "productCode": "CHO11782",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_my9p8y6phsf5.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798608813073
+    },
     {
       "id": "ed_mxjt99bz74hr",
       "publisherId": "pub_mwdj9szgu35a",
