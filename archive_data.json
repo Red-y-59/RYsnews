@@ -290,6 +290,23 @@
   ],
   "editions": [
     {
+      "id": "ed_my9pcap5ap58",
+      "publisherId": "pub_chunichi",
+      "kind": "团体",
+      "categoryId": "",
+      "eventId": "evt_my9p8y6p89oa",
+      "title": "12月30日　Hey！Say！JUMPの東京ドーム公演　紙面",
+      "deadline": "2027-12-30",
+      "productType": "便利店打印",
+      "productCode": "CHO11791",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_my9pcap5ap58.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798608969257
+    },
+    {
       "id": "ed_my9pb6yjerf6",
       "publisherId": "pub_chunichi",
       "kind": "个人",
