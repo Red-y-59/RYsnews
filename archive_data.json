@@ -290,6 +290,23 @@
   ],
   "editions": [
     {
+      "id": "ed_my9qcgrqyhyf",
+      "publisherId": "pub_daily",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3tak4y5t",
+      "eventId": "evt_my9pb6yj0xbi",
+      "title": "Hey!Say!JUMP東京ドームコンサート山田涼介①",
+      "deadline": "2027-01-28",
+      "productType": "便利店打印",
+      "productCode": "DSP26C30",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_my9qcgrqyhyf.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798610656742
+    },
+    {
       "id": "ed_my9q8o3c9nbb",
       "publisherId": "pub_mwdk20zibepw",
       "kind": "个人",
