@@ -290,6 +290,23 @@
   ],
   "editions": [
     {
+      "id": "ed_my9q7ze0bu03",
+      "publisherId": "pub_mwdk20zibepw",
+      "kind": "个人",
+      "categoryId": "sub_mwdd3tak4y5t",
+      "eventId": "evt_my9pb6yj0xbi",
+      "title": "2026年12月30日 Hey!Say!JUMP 4大ドームツアーin東京D初日 山田涼介1",
+      "deadline": "",
+      "productType": "便利店打印",
+      "productCode": "SPP26C30",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_my9q7ze0bu03.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798610447592
+    },
+    {
       "id": "ed_my9q6zdtb45s",
       "publisherId": "pub_mwdk20zibepw",
       "kind": "团体",
