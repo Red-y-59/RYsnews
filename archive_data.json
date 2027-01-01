@@ -290,6 +290,23 @@
   ],
   "editions": [
     {
+      "id": "ed_mychojqwaqdk",
+      "publisherId": "pub_hochi",
+      "kind": "团体",
+      "categoryId": "",
+      "eventId": "evt_my9p8y6p89oa",
+      "title": "Hey!Say!JUMP ４大ドームツアー「Juliet」東京公演初日",
+      "deadline": "2027-12-30",
+      "productType": "便利店打印",
+      "productCode": "HCP12541",
+      "sourceUrl": "",
+      "notes": "",
+      "imageUrl": "https://raw.githubusercontent.com/red-y-59/RYsnews/main/images/ed_mychojqwaqdk.jpg",
+      "inPrintList": false,
+      "printed": false,
+      "createdAt": 1798777502456
+    },
+    {
       "id": "ed_mychng53297j",
       "publisherId": "pub_hochi",
       "kind": "个人",
